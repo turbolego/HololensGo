@@ -202,6 +202,17 @@ produces a downloadable artifact, then removes the cert.
 
 ---
 
+## Releases
+
+v1.0.0.0 is published at
+https://github.com/turbolego/HololensGo/releases/tag/v1.0.0.0 with:
+
+- `HololensGo_1.0.0.0_x86.appx` — the x86 app package.
+- `Microsoft.NET.Native.Framework.1.3.appx`, `Microsoft.NET.Native.Runtime.1.4.appx` and `Microsoft.VCLibs.x86.14.00.appx` — the required x86 dependencies.
+- `HololensGo_TemporaryKey.cer` — the per-build signing certificate (valid 29 Oct 2026 – 29 Oct 2027).
+
+Install the dependencies and certificate first, then the app, using Device Portal or Visual Studio. HoloLens 1 has no App Installer. The build is dated 29 Oct 2026 from `main` (commit `1ab81f4`); the release was published on 20 Dec 2026. Rebuilding creates a new per-build certificate.
+
 ## GitHub Pages
 
 The privacy policy is served at:
